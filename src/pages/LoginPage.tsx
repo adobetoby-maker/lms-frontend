@@ -44,6 +44,25 @@ export default function LoginPage() {
     }
   };
 
+  const [demoLoading, setDemoLoading] = useState<'admin'|'learner'|null>(null);
+
+  const handleDemoLogin = async (role: 'admin' | 'learner') => {
+    setServerError('');
+    setDemoLoading(role);
+    try {
+      const creds = role === 'admin'
+        ? { email: 'admin@lms.local',    password: 'Admin123!'   }
+        : { email: 'learner@demo.com',   password: 'Learner123!' };
+      const result = await login(creds.email, creds.password);
+      setAuth(result.user, result.token);
+      navigate(role === 'admin' ? '/admin' : '/dashboard');
+    } catch {
+      setServerError('Demo login failed — please try again.');
+    } finally {
+      setDemoLoading(null);
+    }
+  };
+
   const handleGoogleLogin = () => {
     alert('Google OAuth requires configuration. Please contact your administrator.');
   };
@@ -146,6 +165,29 @@ export default function LoginPage() {
               {isLoading ? 'Signing in…' : 'Sign in'}
             </button>
           </form>
+
+          {/* Demo access — two roles */}
+          <div className="mt-4 space-y-2">
+            <p className="text-center text-xs text-gray-500 uppercase tracking-widest font-semibold">
+              — Try a demo —
+            </p>
+            <div className="grid grid-cols-2 gap-2">
+              <button
+                onClick={() => handleDemoLogin('learner')}
+                disabled={!!demoLoading}
+                className="flex items-center justify-center gap-2 border border-emerald-700/50 hover:border-emerald-500 hover:bg-emerald-500/8 text-emerald-400 hover:text-emerald-300 text-sm font-semibold py-2.5 rounded-lg transition-all disabled:opacity-50"
+              >
+                {demoLoading === 'learner' ? '…' : '🎓'} Learner Demo
+              </button>
+              <button
+                onClick={() => handleDemoLogin('admin')}
+                disabled={!!demoLoading}
+                className="flex items-center justify-center gap-2 border border-violet-700/50 hover:border-violet-500 hover:bg-violet-500/8 text-violet-400 hover:text-violet-300 text-sm font-semibold py-2.5 rounded-lg transition-all disabled:opacity-50"
+              >
+                {demoLoading === 'admin' ? '…' : '⚙️'} Admin Demo
+              </button>
+            </div>
+          </div>
 
           {/* Divider */}
           <div className="relative my-6">

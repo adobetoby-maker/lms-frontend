@@ -1,0 +1,150 @@
+{
+  "hash": "febc6779",
+  "configHash": "78bf86d5",
+  "lockfileHash": "2188a8f4",
+  "browserHash": "88ef8c9a",
+  "optimized": {
+    "@hookform/resolvers/zod": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/@hookform/resolvers/zod/dist/zod.mjs",
+      "file": "@hookform_resolvers_zod.js",
+      "fileHash": "7f3e7730",
+      "needsInterop": false
+    },
+    "@tanstack/react-query": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/@tanstack/react-query/build/modern/index.js",
+      "file": "@tanstack_react-query.js",
+      "fileHash": "993959c7",
+      "needsInterop": false
+    },
+    "axios": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "222f8892",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs",
+      "file": "lucide-react.js",
+      "fileHash": "19c105de",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "6111190f",
+      "needsInterop": true
+    },
+    "react-hook-form": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/react-hook-form/dist/index.esm.mjs",
+      "file": "react-hook-form.js",
+      "fileHash": "fcc3b2c0",
+      "needsInterop": false
+    },
+    "react-player": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/react-player/lib/index.js",
+      "file": "react-player.js",
+      "fileHash": "d4afe50b",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "92b7ef84",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "7ae1600c",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "d3f7d1ed",
+      "needsInterop": true
+    },
+    "zod": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/zod/index.js",
+      "file": "zod.js",
+      "fileHash": "58685d1b",
+      "needsInterop": false
+    },
+    "zustand": {
+      "src": "../../../../../Volumes/Drive 2/projects/lms-frontend/node_modules/zustand/esm/index.mjs",
+      "file": "zustand.js",
+      "fileHash": "4c9cf501",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "DailyMotion-WKLPZFnW": {
+      "file": "DailyMotion-WKLPZFnW.js",
+      "isDynamicEntry": true
+    },
+    "Facebook-C-9ZWPn8": {
+      "file": "Facebook-C-9ZWPn8.js",
+      "isDynamicEntry": true
+    },
+    "FilePlayer-c8ARqPgP": {
+      "file": "FilePlayer-c8ARqPgP.js",
+      "isDynamicEntry": true
+    },
+    "Kaltura-De6sZDhM": {
+      "file": "Kaltura-De6sZDhM.js",
+      "isDynamicEntry": true
+    },
+    "Mixcloud-CeSfuBTk": {
+      "file": "Mixcloud-CeSfuBTk.js",
+      "isDynamicEntry": true
+    },
+    "Mux-TONiSfue": {
+      "file": "Mux-TONiSfue.js",
+      "isDynamicEntry": true
+    },
+    "Preview-CCfjfHnp": {
+      "file": "Preview-CCfjfHnp.js",
+      "isDynamicEntry": true
+    },
+    "SoundCloud-CJapYrx_": {
+      "file": "SoundCloud-CJapYrx_.js",
+      "isDynamicEntry": true
+    },
+    "Streamable-DXWr0Ar0": {
+      "file": "Streamable-DXWr0Ar0.js",
+      "isDynamicEntry": true
+    },
+    "Twitch-BgZMCQjm": {
+      "file": "Twitch-BgZMCQjm.js",
+      "isDynamicEntry": true
+    },
+    "Vidyard-C1tfxhs-": {
+      "file": "Vidyard-C1tfxhs-.js",
+      "isDynamicEntry": true
+    },
+    "Vimeo-BaTo3rHw": {
+      "file": "Vimeo-BaTo3rHw.js",
+      "isDynamicEntry": true
+    },
+    "Wistia-YqkGehXh": {
+      "file": "Wistia-YqkGehXh.js",
+      "isDynamicEntry": true
+    },
+    "YouTube-DfvJuFmi": {
+      "file": "YouTube-DfvJuFmi.js",
+      "isDynamicEntry": true
+    },
+    "chunk-MlKJSoC1": {
+      "file": "chunk-MlKJSoC1.js",
+      "isDynamicEntry": false
+    },
+    "core-DOZghSpt": {
+      "file": "core-DOZghSpt.js",
+      "isDynamicEntry": false
+    },
+    "react-dom-DUakmwWn": {
+      "file": "react-dom-DUakmwWn.js",
+      "isDynamicEntry": false
+    }
+  }
+}
